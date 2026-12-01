@@ -1,0 +1,17 @@
+name = "pablox-qalyouby"
+main = "worker.js"
+compatibility_date = "2025-04-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[vars]
+STORE_ORIGIN = "https://marwanpabloo56-source.github.io"
+
+# Add the DB binding returned by wrangler d1 create pablox-qalyouby.
+
+[[ratelimits]]
+name = "ORDER_LIMIT"
+namespace_id = "1001"
+simple = { limit = 20, period = 60 }
