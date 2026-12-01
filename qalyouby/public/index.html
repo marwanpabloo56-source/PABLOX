@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PABLOX | طلبات القليوبي</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121314;color:#fff;font:17px Tahoma,Arial,sans-serif}main{max-width:850px;margin:auto;padding:24px}
+header,article,form{background:#222527;padding:18px;border-radius:12px;margin-bottom:12px}
+button,input{font:inherit;padding:10px;border-radius:6px;border:0;margin:4px}button{background:#ffc573;cursor:pointer}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}
+#notice{color:#ffd394}#receipt{display:none}@media print{@page{margin:3mm}body{color:black;background:white}main{display:none}#receipt{display:block;max-width:72mm;font:13px/1.4 Tahoma,sans-serif}}
+</style><main><header><b dir="ltr">PABLOX</b><h1>طلبات القليوبي</h1></header>
+<form id="login"><label>كلمة دخول الكاشير <input type="password" id="key" required autocomplete="current-password"></label><button>دخول</button></form>
+<button hidden id="logout">خروج</button><p id="notice" role="status"></p><section id="orders"></section></main><pre id="receipt"></pre>
+<script type="module" src="/cashier.js"></script></html>
