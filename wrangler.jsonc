@@ -1,0 +1,37 @@
+{
+  "name": "pablox",
+  "main": "qalyouby/cloudflare.js",
+  "compatibility_date": "2025-04-01",
+  "assets": {
+    "directory": "./qalyouby/public",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "STORE_ORIGIN": "https://marwanpabloo56-source.github.io"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "pablox-qalyouby"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "ORDER_LIMIT",
+      "namespace_id": "1001",
+      "simple": {
+        "limit": 20,
+        "period": 60
+      }
+    }
+  ],
+  "rules": [
+    {
+      "type": "Text",
+      "globs": [
+        "**/*.sql"
+      ],
+      "fallthrough": true
+    }
+  ]
+}
